@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Tracker - Multi-User</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Auth Section -->
+        <section id="auth-section" class="auth-section">
+            <header>
+                <h1>Focus Tracker</h1>
+                <p>Register or log in to manage your tasks privately.</p>
+            </header>
+            <div class="auth-box">
+                <div class="auth-tabs">
+                    <button id="login-tab" class="active">Login</button>
+                    <button id="register-tab">Register</button>
+                </div>
+                <form id="auth-form">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <button type="submit" id="auth-submit-btn">Login</button>
+                </form>
+                <p id="auth-message" class="auth-message"></p>
+            </div>
+        </section>
+
+        <!-- Main App Section (Hidden initially) -->
+        <section id="main-app" class="hidden">
+            <header>
+                <div class="nav-bar">
+                    <span id="user-display"></span>
+                    <button id="logout-btn">Logout</button>
+                </div>
+                <h1>Your Focus</h1>
+            </header>
+
+            <section class="todo-input-section">
+                <div class="input-group">
+                    <input type="text" id="todo-title" placeholder="What needs to be done?">
+                    <textarea id="todo-desc" placeholder="Add a description (optional)"></textarea>
+                    <button id="add-btn">Add Task</button>
+                </div>
+            </section>
+
+            <section class="todo-list-section">
+                <div class="list-header">
+                    <h2>Tasks</h2>
+                    <div id="stats">0 tasks remaining</div>
+                </div>
+                <div id="todo-list">
+                    <!-- Todos will be injected here -->
+                </div>
+            </section>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
